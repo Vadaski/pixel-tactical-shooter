@@ -1,0 +1,247 @@
+{
+  "generatedAt": "2026-02-27T17:36:40.360Z",
+  "vision": "Build a premium tactical arena shooter with top-tier art direction, deep combat mastery loops, sticky progression, and launch-ready production quality.",
+  "summary": {
+    "total": 25,
+    "fulfilled": 7,
+    "failed": 0,
+    "skipped": 0,
+    "pending": 18
+  },
+  "nodes": [
+    {
+      "id": "AMP-9e531458",
+      "wish": "Build a premium tactical arena shooter with top-tier art direction, deep combat mastery loops, sticky progression, and launch-ready production quality.",
+      "depth": 0,
+      "isLeaf": false,
+      "dependsOn": [],
+      "status": "fulfilled"
+    },
+    {
+      "id": "AMP-65ddc923",
+      "wish": "Define a clear fantasy, target audience, and differentiator that can anchor premium positioning.",
+      "depth": 1,
+      "isLeaf": false,
+      "dependsOn": [],
+      "status": "fulfilled"
+    },
+    {
+      "id": "AMP-2b4d5eed",
+      "wish": "Codify value proposition and tone of voice for premium storefront positioning.",
+      "depth": 2,
+      "isLeaf": true,
+      "dependsOn": [],
+      "status": "pending"
+    },
+    {
+      "id": "AMP-80211571",
+      "wish": "Add momentum, style-rank, score chain, and contract pacing mechanics to every match.",
+      "depth": 2,
+      "isLeaf": true,
+      "dependsOn": [],
+      "status": "pending"
+    },
+    {
+      "id": "AMP-ae205939",
+      "wish": "Define a coherent art direction with signature typography, palette, and environment language.",
+      "depth": 2,
+      "isLeaf": true,
+      "dependsOn": [],
+      "status": "pending"
+    },
+    {
+      "id": "AMP-a8c6a285",
+      "wish": "Implement account-like progression tracks with unlock pacing and cosmetic reward ladders.",
+      "depth": 2,
+      "isLeaf": true,
+      "dependsOn": [],
+      "status": "pending"
+    },
+    {
+      "id": "AMP-e50fe7d8",
+      "wish": "Design short-session highlight moments that are inherently clip-worthy and shareable.",
+      "depth": 2,
+      "isLeaf": true,
+      "dependsOn": [],
+      "status": "pending"
+    },
+    {
+      "id": "AMP-6f3183bf",
+      "wish": "Instrument telemetry for combat balance, funnel drop-off, and progression pacing.",
+      "depth": 2,
+      "isLeaf": true,
+      "dependsOn": [],
+      "status": "pending"
+    },
+    {
+      "id": "AMP-3a5a764f",
+      "wish": "Build a mastery-focused combat loop with measurable style expression and replay value.",
+      "depth": 1,
+      "isLeaf": false,
+      "dependsOn": [
+        "AMP-65ddc923"
+      ],
+      "status": "fulfilled"
+    },
+    {
+      "id": "AMP-c95a7dc2",
+      "wish": "Ship a top-tier visual and UX identity that feels intentional, polished, and instantly recognizable.",
+      "depth": 1,
+      "isLeaf": false,
+      "dependsOn": [
+        "AMP-65ddc923"
+      ],
+      "status": "fulfilled"
+    },
+    {
+      "id": "AMP-e21e8d46",
+      "wish": "Define 3 player archetypes and map features to each cohort needs.",
+      "depth": 2,
+      "isLeaf": true,
+      "dependsOn": [
+        "AMP-2b4d5eed"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AMP-147fd740",
+      "wish": "Expand weapon identity and readability with stronger feedback, recoil feel, and tactical roles.",
+      "depth": 2,
+      "isLeaf": true,
+      "dependsOn": [
+        "AMP-80211571"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AMP-dcd5a0f2",
+      "wish": "Upgrade menu, HUD, and results UI to product-level hierarchy, spacing, and interaction polish.",
+      "depth": 2,
+      "isLeaf": true,
+      "dependsOn": [
+        "AMP-ae205939"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AMP-6879606d",
+      "wish": "Improve in-game world fidelity with atmospheric lighting, set-dressing, and cohesive props.",
+      "depth": 2,
+      "isLeaf": true,
+      "dependsOn": [
+        "AMP-ae205939"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AMP-cffcf9a0",
+      "wish": "Add rotating contracts, milestones, and seasonal objectives that refresh weekly.",
+      "depth": 2,
+      "isLeaf": true,
+      "dependsOn": [
+        "AMP-a8c6a285"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AMP-70202f60",
+      "wish": "Create launch content beats including challenge events, creator kits, and community operations.",
+      "depth": 2,
+      "isLeaf": true,
+      "dependsOn": [
+        "AMP-e50fe7d8"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AMP-51fce0e9",
+      "wish": "Strengthen CI gates with deterministic gameplay tests and performance budgets.",
+      "depth": 2,
+      "isLeaf": true,
+      "dependsOn": [
+        "AMP-6f3183bf"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AMP-94ed369d",
+      "wish": "Create retention systems including progression, contracts, and daily reasons to return.",
+      "depth": 1,
+      "isLeaf": false,
+      "dependsOn": [
+        "AMP-3a5a764f"
+      ],
+      "status": "fulfilled"
+    },
+    {
+      "id": "AMP-f818bdae",
+      "wish": "Harden production quality with telemetry, testing, and release operations.",
+      "depth": 1,
+      "isLeaf": false,
+      "dependsOn": [
+        "AMP-3a5a764f"
+      ],
+      "status": "fulfilled"
+    },
+    {
+      "id": "AMP-a254101b",
+      "wish": "Design launch content, social hooks, and viral loops that support breakout growth.",
+      "depth": 1,
+      "isLeaf": false,
+      "dependsOn": [
+        "AMP-c95a7dc2"
+      ],
+      "status": "fulfilled"
+    },
+    {
+      "id": "AMP-27e1e303",
+      "wish": "Translate the product fantasy into concrete in-game pillars and KPI targets.",
+      "depth": 2,
+      "isLeaf": true,
+      "dependsOn": [
+        "AMP-e21e8d46"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AMP-be03b6d6",
+      "wish": "Design deterministic challenge presets for onboarding, mastery, and high-skill replay loops.",
+      "depth": 2,
+      "isLeaf": true,
+      "dependsOn": [
+        "AMP-147fd740"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AMP-3db89301",
+      "wish": "Introduce long-term mastery stats and personal best tracking for player self-challenge.",
+      "depth": 2,
+      "isLeaf": true,
+      "dependsOn": [
+        "AMP-cffcf9a0"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AMP-892f60ab",
+      "wish": "Build referral and squad challenge mechanics that reward social propagation.",
+      "depth": 2,
+      "isLeaf": true,
+      "dependsOn": [
+        "AMP-70202f60"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AMP-662ed32e",
+      "wish": "Prepare shipping operations docs, QA runbooks, and release rollback plans.",
+      "depth": 2,
+      "isLeaf": true,
+      "dependsOn": [
+        "AMP-51fce0e9"
+      ],
+      "status": "pending"
+    }
+  ]
+}

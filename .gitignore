@@ -1,0 +1,6 @@
+node_modules
+.va
+.DS_Store
+dist
+coverage
+*.log

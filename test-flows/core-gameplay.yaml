@@ -1,0 +1,36 @@
+name: "Core Gameplay Smoke Test"
+description: "Validates fundamental gameplay mechanics work correctly"
+preconditions:
+  - "pnpm --filter pixel-tactical-shooter build passes"
+  - "pnpm --filter pixel-tactical-shooter test passes"
+
+checks:
+  - name: "Build succeeds"
+    command: "cd /Users/vadaski/vadaski/Code/va-project && pnpm --filter pixel-tactical-shooter build"
+    must:
+      - exit_code: 0
+
+  - name: "All unit tests pass"
+    command: "cd /Users/vadaski/vadaski/Code/va-project && pnpm --filter pixel-tactical-shooter test"
+    must:
+      - exit_code: 0
+
+  - name: "TypeScript strict check"
+    command: "cd /Users/vadaski/vadaski/Code/va-project && pnpm --filter pixel-tactical-shooter lint"
+    must:
+      - exit_code: 0
+
+  - name: "Gameplay simulation tests"
+    command: "cd /Users/vadaski/vadaski/Code/va-project && pnpm --filter pixel-tactical-shooter test:gameplay"
+    must:
+      - exit_code: 0
+
+  - name: "Audio system tests"
+    command: "cd /Users/vadaski/vadaski/Code/va-project && pnpm --filter pixel-tactical-shooter test:audio"
+    must:
+      - exit_code: 0
+
+  - name: "Stability tests"
+    command: "cd /Users/vadaski/vadaski/Code/va-project && pnpm --filter pixel-tactical-shooter test:stability"
+    must:
+      - exit_code: 0
